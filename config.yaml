@@ -1,0 +1,23 @@
+target:
+  p_inj_psi: 4500.0
+  p_prod_psi: 3600.0
+  sg_prod: 7.0
+
+param_ranges:
+  - name: porosity
+    min: 0.15
+    max: 0.35
+  - name: permeability
+    min: 50
+    max: 500
+
+optimizer: pso
+swarm_size: 10
+iterations: 8
+epochs_per_eval: 15
+interior_per_eval: 80
+
+weights:
+  p_inj: 1.0
+  p_prod: 1.0
+  sg: 0.5
